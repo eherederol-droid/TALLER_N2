@@ -1,0 +1,32 @@
+# Entorno virtual
+env/
+venv/
+.venv/
+
+# Variables de entorno
+.env
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Base de datos SQLite
+db.sqlite3
+
+# Archivos de VS Code
+.vscode/
+
+# Archivos de logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.swp
+
+# Archivos estáticos compilados
+staticfiles/
+
+# Migraciones (opcional, solo si no quieres subirlas)
+# */migrations/
+# !*/migrations/__init__.py
